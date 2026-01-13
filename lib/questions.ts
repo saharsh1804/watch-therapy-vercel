@@ -1,0 +1,125 @@
+import { Question } from './types';
+
+export const QUESTIONS: Question[] = [
+    {
+        id: 0,
+        key: 'format',
+        text: "Let's start here. format?",
+        type: 'single',
+        options: [
+            { id: 'movie', text: 'Movie', response: 'Cinema therapy. Classic choice.', value: 'movie' },
+            { id: 'tv', text: 'Series', response: 'Commitment issues? Or ready for a long haul?', value: 'tv' },
+            { id: 'surprise', text: 'Surprise me', response: 'Living on the edge. I like it.', value: 'surprise' },
+        ],
+    },
+    {
+        id: 1,
+        key: 'language',
+        text: 'Language preference?',
+        type: 'single',
+        options: [
+            { id: 'hi', text: 'Hindi', response: 'Desi vibes only. Got it.', value: 'hi' },
+            { id: 'en', text: 'English', response: 'Universal language. Solid.', value: 'en' },
+            { id: 'mix', text: 'Mix of both', response: 'Best of both worlds.', value: 'mix' },
+            { id: 'surprise', text: 'Surprise me', response: 'Open minded. Love that for you.', value: 'surprise' },
+        ],
+    },
+    {
+        id: 2,
+        key: 'feeling',
+        text: 'How do you want to feel?',
+        type: 'single',
+        options: [
+            { id: 'warm_hug', text: 'Like a warm hug', response: 'Wholesome hours detected.', value: 'feel_good' },
+            { id: 'laughter', text: 'Like uncontrollable laughter', response: 'Laughter is the best medicine.', value: 'comedy' },
+            { id: 'dopamine', text: 'Like dopamine + chaos', response: 'Adrenaline junkie. Noted.', value: 'action_thriller' },
+            { id: 'smart', text: 'Like "wow I’m smart"', response: 'Big brain energy today.', value: 'mind_bending' },
+            { id: 'crying', text: 'Like crying in HD', response: 'Tissues at the ready.', value: 'emotional' },
+            { id: 'dark', text: 'Like dark but tasty', response: 'Exploring the shadows. Respect.', value: 'dark' },
+        ],
+    },
+    {
+        id: 3,
+        key: 'battery',
+        text: 'Current brain battery?',
+        type: 'single',
+        options: [
+            { id: '5', text: '5% — I can’t process anything', response: 'No thinking, just vibes.', value: 'low' },
+            { id: '30', text: '30% — keep it simple', response: 'Easy breezy. We can do that.', value: 'medium' },
+            { id: '70', text: '70% — I can handle drama', response: 'Ready for some spice.', value: 'high' },
+            { id: '100', text: '100% — hit me with intensity', response: 'Bring on the complexity.', value: 'max' },
+        ],
+    },
+    {
+        id: 4,
+        key: 'boundaries',
+        text: 'Boundary check. Use your veto card (Max 2):',
+        type: 'multi',
+        maxSelections: 2,
+        options: [
+            { id: 'overthink', text: 'Make me overthink', response: 'Noted. Keeping it straightforward.', value: 'complexity' },
+            { id: 'emotional_damage', text: 'Emotionally damage me', response: 'Protecting your heart today.', value: 'sadness' },
+            { id: 'slow', text: 'Move too slow', response: 'Pacing matters. Fast lane only.', value: 'slow_burn' },
+            { id: 'cringe', text: 'Give second-hand embarrassment', response: 'No cringe allowed. Copy that.', value: 'cringe' },
+            { id: 'scare', text: 'Scare me', response: 'Lights on. No monsters.', value: 'horror' },
+            { id: 'talky', text: 'Talk too much, do too little', response: 'Action > Words. Got it.', value: 'dialogue_heavy' },
+        ],
+    },
+    {
+        id: 5,
+        key: 'ending',
+        text: 'Preferred ending flavor?',
+        type: 'single',
+        options: [
+            { id: 'happy', text: 'Happy & satisfying', response: 'We love a happy ending.', value: 'happy' },
+            { id: 'twisty', text: 'Twisty & shocking', response: 'prepare to be shook.', value: 'twist' },
+            { id: 'bittersweet', text: 'Bittersweet but meaningful', response: 'Real life vibes. Fair.', value: 'bittersweet' },
+            { id: 'messy', text: 'Messy but entertaining', response: 'Chaos is a ladder.', value: 'ambiguous' },
+        ],
+    },
+    {
+        id: 6,
+        key: 'time',
+        text: 'Time commitment?',
+        type: 'single',
+        options: [
+            { id: 'short', text: '20–40 mins', response: 'Short and sweet.', value: 'short' },
+            { id: 'medium', text: '1–1.5 hours', response: 'Standard movie night.', value: 'medium' },
+            { id: 'long', text: '2+ hours', response: 'Cinema appreciator.', value: 'long' },
+            { id: 'binge', text: 'Binge mode', response: 'Cancel your plans.', value: 'binge' },
+        ],
+    },
+    {
+        id: 7,
+        key: 'discovery',
+        text: 'Comfort zone vs Discovery zone?',
+        type: 'single',
+        options: [
+            { id: 'comfort', text: 'Comfort pick (safe vibes)', response: 'Warm blanket mode.', value: 'popular' },
+            { id: 'new', text: 'Something new (hidden gem)', response: 'Adventurous spirit.', value: 'niche' },
+            { id: 'mix', text: 'Mix (safe but fresh)', response: 'Balanced diet.', value: 'balanced' },
+        ],
+    },
+    {
+        id: 8,
+        key: 'watch_style',
+        text: 'How are we watching?',
+        type: 'single',
+        options: [
+            { id: 'focused', text: 'Fully focused', response: 'Respect the art.', value: 'focused' },
+            { id: 'half', text: 'Half-watching (scrolling)', response: 'Multitasking pro.', value: 'casual' },
+            { id: 'bg', text: 'Background mode', response: 'Just needed noise.', value: 'background' },
+            { id: 'group', text: 'With someone (keep it safe)', response: 'No awkward scenes. Roger that.', value: 'safe' },
+        ],
+    },
+    {
+        id: 9,
+        key: 'output',
+        text: 'How do you want the result?',
+        type: 'single',
+        options: [
+            { id: 'one', text: 'One perfect pick', response: 'Bold choice. Trust accepted.', value: 'single' },
+            { id: 'three', text: 'Give me 3 options', response: 'Choice is power.', value: 'multiple' },
+        ],
+    },
+];

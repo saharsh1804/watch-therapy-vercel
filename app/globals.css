@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cinema-black: #0a0a0a;
+  --color-cinema-dark: #121212;
+  --color-glass-white: rgba(255, 255, 255, 0.1);
+  --color-glass-border: rgba(255, 255, 255, 0.2);
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.glass-button {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease-out;
+}
+
+.glass-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.glass-button-active {
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
+  border-color: white;
+}
+
+/* Cinematic Gradient Background */
+.cinematic-bg {
+  background: radial-gradient(circle at 50% 0%, #2a2a4a 0%, #0a0a0a 60%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+/* Typography Scale */
+h1 {
+  @apply text-4xl md:text-5xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-white to-white/60;
+}
+
+h2 {
+  @apply text-2xl md:text-3xl font-semibold tracking-wide;
+}
+
+.text-gradient {
+  @apply text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-white to-purple-300;
+}
